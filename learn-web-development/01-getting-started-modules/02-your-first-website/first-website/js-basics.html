@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Basics</title>
+
+  <style>
+    .done {
+      color: darkseagreen;
+      text-decoration: line-through solid black 1px;
+    }
+  </style>
+</head>
+<body>
+  <p>Instructions for life:</p>
+
+  <ul>
+    <li>Eat</li>
+    <li>Sleep</li>
+    <li>Repeat</li>
+  </ul>
+</body>
+<script>
+    const listItems = document.querySelectorAll("li");
+
+    function toggleDone(e) {
+      if (!e.target.className) {
+        e.target.className = "done";
+      } else {
+        e.target.className = "";
+      }
+    }
+
+    listItems.forEach((item) => {
+      item.addEventListener("click", toggleDone);
+    });
+  </script>
+</html>
