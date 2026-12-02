@@ -1,0 +1,37 @@
+<!-- 
+Open the file in a browser and see how it looks. 
+
+The problems:
+- The paragraph and list item elements have no closing tags. This doesn't seem to
+  have affected the markup rendering too badly, as it is easy to infer where one
+  element should end and another should begin.
+- The first `<strong>` element has no closing tag. This is a bit more problematic,
+  as it isn't easy to tell where the element is supposed to end. The whole of
+  the rest of the text has been rendered in bold.
+- This section is badly nested: `<strong>strong <em>strong emphasized?</strong> 
+  what is this?</em>`. It is not easy to tell how this has been interpreted
+  because of the previous problem.
+- The `href` attribute is missing a closing double quote. This seems to have
+  caused the biggest problem — the link has not been rendered at all.
+
+You should examine the rendered DOM and compare it to the source code. To do 
+this, open your browser's DOM inspector.
+-->
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <title>HTML debugging examples</title>
+  </head>
+
+  <body>
+    <h1>HTML debugging examples</h1>
+    <p>What causes errors in HTML?
+    <ul>
+      <li>Unclosed elements: If an element is <strong>not closed properly,then its effect can spread to areas you didn't intend
+      <li>Badly nested elements: Nesting elements properly is also very important for code behaving correctly. <strong>strong <em>strong emphasized?</strong> what is this?</em>
+      <li>Unclosed attributes: Another common source of HTML problems. Let's look at an example: <a href="https://www.mozilla.org/>link to Mozilla homepage</a>
+    </ul>
+  </body>
+</html>
