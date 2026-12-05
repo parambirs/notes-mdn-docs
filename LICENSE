@@ -1,0 +1,38 @@
+Licensing
+=========
+
+Prose and notes
+---------------
+
+The written notes in this repository are adapted from MDN Web Docs
+(https://developer.mozilla.org/), copyright MDN contributors, and are
+licensed under the Creative Commons Attribution-ShareAlike 2.5 license
+(CC BY-SA 2.5).
+
+    Human-readable summary: https://creativecommons.org/licenses/by-sa/2.5/
+    Full legal code:        https://creativecommons.org/licenses/by-sa/2.5/legalcode
+
+You are free to share and adapt this material for any purpose, even
+commercially, provided that you:
+
+  - give appropriate credit to MDN contributors and indicate if changes
+    were made (see README.md for the attribution statement), and
+  - distribute your contributions under the same license (CC BY-SA 2.5,
+    or a later version of that license with the same License Elements).
+
+The notes have been modified from the originals (summarized, reorganized
+and annotated).
+
+Code examples
+-------------
+
+Code examples taken from MDN are in the public domain under CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Trademarks and third-party material
+-----------------------------------
+
+This repository is not affiliated with or endorsed by Mozilla. Mozilla,
+Firefox and their logos are trademarks of the Mozilla Foundation and are
+not covered by the licenses above. Third-party packages (for example
+those listed in package-lock.json files) remain under their own licenses.
